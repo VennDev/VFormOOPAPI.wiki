@@ -21,7 +21,7 @@ public function onEnable() : void{
  VFormLoader::init($this);
 }
 ```
-- Note: if you do not add `VapmPMMP::init($this)` to `onEnable()` then your chance of failure is up to _**99.99%**_
+- Note: if you do not add `VFormLoader::init($this)` to `onEnable()` then your chance of failure is up to _**99.99%**_
 - In the latest version of VFormOOPAPI, you need to use `YourClass::getInstance($player)->sendForm()` instead of `YourClass::send($player)`
 
 ## Example

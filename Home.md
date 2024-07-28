@@ -15,10 +15,10 @@ We will show you how to use it
 ## Code in onEnable()
 ```php
 ...
-use venndev\vapm\VapmPMMP;
+use venndev\vformoopapi\VFormLoader;
 
 public function onEnable() : void{
- VapmPMMP::init($this);
+ VFormLoader::init($this);
 }
 ```
 - Note: if you do not add `VapmPMMP::init($this)` to `onEnable()` then your chance of failure is up to _**99.99%**_

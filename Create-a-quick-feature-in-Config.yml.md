@@ -66,6 +66,13 @@ class CustomForm {
        });
      }
    }
+   $yourFileName->setFormClose(function(Player $player): void {
+      $player->sendMessage("You closed the sneaking form!");
+   });
+
+   $yourFileName->setFormSubmit(function(Player $player, mixed $data): void {
+       $player->sendMessage("You submitted the sneaking form!");
+   });
    $yourFileName->sendForm();
   }
 }

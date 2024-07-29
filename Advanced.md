@@ -36,10 +36,8 @@ use venndev\vformoopapi\utils\TypeForm;
     type: TypeForm::NORMAL_FORM,
     content: ""
 )]
-final class JoinForm extends Form
+final class YourForm extends Form
 {
-
-    public static string $aa = "aa";
 
     public function __construct(Player $player)
     {

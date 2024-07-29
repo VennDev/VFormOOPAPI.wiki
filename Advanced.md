@@ -47,7 +47,7 @@ final class YourForm extends Form
 
     #[VButton(
         text: new GetString("messages.hello_world"), // Process text button with class GetString
-        image: "https://raw.githubusercontent.com/GabBiswajit/ImageLoader/1c841d8c0cb80bf4d1adb28a4860f7dd7ac123e5/icon.png",
+        image: "...",
         label: "Click me!"
     )]
     public function testButton(Player $player, mixed $data): void

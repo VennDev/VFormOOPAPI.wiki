@@ -32,7 +32,7 @@ use venndev\vformoopapi\Form;
 use venndev\vformoopapi\utils\TypeForm;
 
 #[VForm(
-    title: "Join Form",
+    title: "My Form",
     type: TypeForm::NORMAL_FORM,
     content: ""
 )]

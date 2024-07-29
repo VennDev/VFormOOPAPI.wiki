@@ -15,6 +15,7 @@ final class GetString extends VResultString
 
     #[Override] public function getResult(): string
     {
+        // You can do anything here!
         return $this->getInput();
     }
 

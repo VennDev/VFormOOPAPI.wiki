@@ -2,6 +2,7 @@ Let's say you want to get strings from config or external files into the Form's 
 
 **GetString**
 ```php
+...
 use Override;
 use venndev\vformoopapi\results\VResultString;
 
@@ -15,8 +16,7 @@ final class GetString extends VResultString
 
     #[Override] public function getResult(): string
     {
-        // You can do anything here!
-        return $this->getInput();
+        return YourPlugin::getInstance()->getConfig()->getNested($this->getInput());
     }
 
 }
@@ -46,7 +46,7 @@ final class YourForm extends Form
     }
 
     #[VButton(
-        text: new GetString("Test Button //player"), // Process text button with class GetString
+        text: new GetString("messages.hello_world"), // Process text button with class GetString
         image: "https://raw.githubusercontent.com/GabBiswajit/ImageLoader/1c841d8c0cb80bf4d1adb28a4860f7dd7ac123e5/icon.png",
         label: "Click me!"
     )]

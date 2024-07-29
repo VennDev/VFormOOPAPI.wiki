@@ -36,9 +36,16 @@ final class YourClass extends Form{
    $player->sendMessage("You pressed button 2!");
   }
   
-  public function onClose(Player $player) : void{
-    $player->sendMessage("You have closed the menu");
-  }
+    protected function onClose(Player $player): void
+    {
+        $player->sendMessage("You have closed the form");
+    }
+
+    // This method is called when the form is submitted
+    protected function onCompletion(Player $player, mixed $data): void
+    {
+        // TODO: Implement onCompletion() method.
+    }
 }
 ```
 - NOTE: 

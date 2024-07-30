@@ -18,14 +18,13 @@ We will show you how to use it
 use venndev\vformoopapi\VFormLoader;
 
 public function onEnable() : void{
- VFormLoader::init($this);
+   VFormLoader::init($this);
 }
 ```
-- Note: if you do not add `VFormLoader::init($this)` to `onEnable()` then your chance of failure is up to _**99.99%**_
-- In the latest version of VFormOOPAPI, you need to use `YourClass::getInstance($player)->sendForm()` instead of `YourClass::send($player)`
+- Note: You need to init VFormLoader::init($this) to request the method definition into your plugin to use this virion!
 
 ## Example
-### YourFile.php
+### YourForm.php
 ```php
 use venndev\vformoopapi\Form;
 use venndev\vformoopapi\utils\TypeForm;
@@ -35,7 +34,7 @@ use venndev\vformoopapi\utils\TypeForm;
   title: "Your Title",
   type: TypeForm::NORMAL_FORM
 )]
-class YourFile extends Form{
+class YourForm extends Form{
   use SingletonTrait;
   public function __construct(Player $player){
    parent::__construct($player);
@@ -51,7 +50,7 @@ use YourFile;
 class YourCommandFile {
   //Your code...
   public function execute(CommandSender $sender, string $label, array $args){
-   if($sender instanceof Player){
+   if ($sender instanceof Player) {
       YourFile::getInstance($player)->sendForm();
    }
   }
